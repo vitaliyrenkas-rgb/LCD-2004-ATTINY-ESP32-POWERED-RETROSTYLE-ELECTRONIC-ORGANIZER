@@ -7,7 +7,7 @@
 		(at 13.97 -12.93 0)
 		(unlocked yes)
 		(layer "F.SilkS")
-		(uuid "b5ebc340-6fa3-469f-9848-0d508f7d555f")
+		(uuid "e7accdee-343a-4762-a47a-5b6f9028d649")
 		(effects
 			(font
 				(size 1 1)
@@ -19,7 +19,7 @@
 		(at 13.97 -11.43 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "d4ffde38-2b9d-4629-887e-ef1f50eb9c9f")
+		(uuid "efc59a55-fc7a-4f14-9bfc-2970055f902d")
 		(effects
 			(font
 				(size 1 1)
@@ -32,7 +32,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "95acb7d8-ea3c-47eb-862f-ed074b5fa90b")
+		(uuid "0eb0f1df-a2e8-45af-90ae-09fe010fe3b8")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -44,7 +44,7 @@
 		(unlocked yes)
 		(layer "F.Fab")
 		(hide yes)
-		(uuid "da663a26-8048-4356-898d-6beb730e226e")
+		(uuid "5d03dfbd-69dd-4c87-bef3-7407fa2f5a5a")
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -61,7 +61,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "d0cd269c-3153-41c9-8af4-2b7d662819b1")
+		(uuid "16502cac-a2da-4a26-ac11-7b80f6349634")
 	)
 	(fp_line
 		(start -0.635 12.065)
@@ -71,7 +71,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "9253f640-02ef-4fa7-a96b-08b8dfbb6997")
+		(uuid "f6af554a-6778-463c-b97d-aca9ab343e01")
 	)
 	(fp_line
 		(start 0 0)
@@ -81,7 +81,7 @@
 			(type dash)
 		)
 		(layer "F.SilkS")
-		(uuid "2169ebf3-ddeb-4802-a3bb-23ecaa2a2127")
+		(uuid "5ea7769b-be83-4114-a08b-f25191986fb2")
 	)
 	(fp_line
 		(start 0 5.08)
@@ -91,7 +91,7 @@
 			(type default)
 		)
 		(layer "F.SilkS")
-		(uuid "4f348d8d-96d0-4cbe-acc4-104e0b378b30")
+		(uuid "deff7776-22be-4365-acf7-343e09b16172")
 	)
 	(fp_line
 		(start 0 17.145)
@@ -101,7 +101,7 @@
 			(type dash)
 		)
 		(layer "F.SilkS")
-		(uuid "429e7f48-632e-4ec9-9ddc-290902839347")
+		(uuid "cc10b32e-7da4-49b9-8e68-251d873943b0")
 	)
 	(fp_line
 		(start 26.67 15.24)
@@ -111,7 +111,7 @@
 			(type dash)
 		)
 		(layer "F.SilkS")
-		(uuid "561c7853-3b18-4403-9800-2840e0e7a7dc")
+		(uuid "55e700e2-86a5-4848-9b87-d66219ede94a")
 	)
 	(fp_line
 		(start 27.94 0)
@@ -121,7 +121,7 @@
 			(type dash)
 		)
 		(layer "F.SilkS")
-		(uuid "824fa3e1-1a3a-4d5b-8c11-b8f77098dfce")
+		(uuid "b21c57db-7463-4295-b44e-13be59494a1a")
 	)
 	(fp_line
 		(start 27.94 1.905)
@@ -131,7 +131,7 @@
 			(type dash)
 		)
 		(layer "F.SilkS")
-		(uuid "49c3974c-912b-41d0-95b2-693ffcab6886")
+		(uuid "81d1b258-c30a-4522-a3be-7cb5988d63d7")
 	)
 	(fp_line
 		(start 27.94 1.905)
@@ -141,7 +141,7 @@
 			(type dash)
 		)
 		(layer "F.SilkS")
-		(uuid "721e01ba-a774-43f5-abc8-95387bbb3427")
+		(uuid "95a85f00-da52-429c-9133-2076772ec88f")
 	)
 	(fp_line
 		(start 27.94 17.145)
@@ -151,13 +151,13 @@
 			(type dash)
 		)
 		(layer "F.SilkS")
-		(uuid "bb90a331-26ab-466d-94cf-481a5d551566")
+		(uuid "e68c5434-a884-4507-802c-1af43a4f56c4")
 	)
 	(fp_text user "${REFERENCE}"
 		(at 13.97 -9.93 0)
 		(unlocked yes)
 		(layer "F.Fab")
-		(uuid "0ec169ee-fe8c-4f28-88f3-2e5b71e4a160")
+		(uuid "1c2dae02-a84d-46d0-9221-40a2483e1d26")
 		(effects
 			(font
 				(size 1 1)
@@ -171,7 +171,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "3b07aba7-3cf7-4ad8-ab37-bf1c99aa3492")
+		(uuid "15bf8e74-7dbe-498a-86e8-930a2400a6b9")
 	)
 	(pad "2" thru_hole rect
 		(at 1.5 15.6)
@@ -179,7 +179,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "0543c102-ceb1-41d8-9924-d5b08697d7b0")
+		(uuid "0112ec83-3cea-4ae5-b700-557fdac2244f")
 	)
 	(pad "3" thru_hole rect
 		(at 24.5 1.6)
@@ -187,7 +187,7 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "dc0cc81a-c94f-47fb-9f46-202dd1d95448")
+		(uuid "4617bb9e-4288-4d61-b0ec-d10f09b149ab")
 	)
 	(pad "4" thru_hole rect
 		(at 24.5 15.6)
@@ -195,23 +195,23 @@
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "9b7beac6-bb00-443e-acd8-506d03ded91a")
+		(uuid "c5d5588d-662d-4748-b330-878f8a33d5c1")
 	)
 	(pad "5" thru_hole rect
-		(at 24.5 4)
+		(at 24.5 5)
 		(size 1.7 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "a33ffca8-2a15-46fe-b325-c8afcd7c782d")
+		(uuid "3964b85b-41db-4c88-a4d1-54e147a14ee8")
 	)
 	(pad "6" thru_hole rect
-		(at 24.5 13.5)
+		(at 24.5 12)
 		(size 1.7 1.5)
 		(drill 1)
 		(layers "*.Cu" "*.Mask")
 		(remove_unused_layers no)
-		(uuid "3782848a-b3b8-4d3d-94b6-fd86a7c3c7c6")
+		(uuid "146a2d50-e33a-45dd-8fda-049e57ad3bd9")
 	)
 	(embedded_fonts no)
 	(model "${KIPRJMOD}/Lilka_TP4056/3dmodels/tp4056_pcb_asm.stp"

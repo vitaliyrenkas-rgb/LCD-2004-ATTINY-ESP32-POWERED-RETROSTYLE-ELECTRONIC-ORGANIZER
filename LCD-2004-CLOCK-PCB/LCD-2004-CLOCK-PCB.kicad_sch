@@ -2562,6 +2562,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 92.71) (xy 105.41 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1302be88-367c-4cdc-b5d3-f2cf53bb2700")
+	)
+	(wire
+		(pts
 			(xy 105.41 80.01) (xy 97.79 80.01)
 		)
 		(stroke
@@ -2632,6 +2642,16 @@
 	)
 	(wire
 		(pts
+			(xy 85.09 77.47) (xy 105.41 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2d284ca5-0b9d-4a96-8aa1-b9d678c0bfed")
+	)
+	(wire
+		(pts
 			(xy 57.15 133.35) (xy 57.15 128.27)
 		)
 		(stroke
@@ -2682,16 +2702,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 77.47) (xy 97.79 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3ac8568d-bf59-4007-9efb-752faecaee37")
-	)
-	(wire
-		(pts
 			(xy 72.39 41.91) (xy 86.36 41.91)
 		)
 		(stroke
@@ -2729,16 +2739,6 @@
 			(type default)
 		)
 		(uuid "4e792300-4d4a-44ad-a19d-e72a4c1689cf")
-	)
-	(wire
-		(pts
-			(xy 105.41 88.9) (xy 97.79 88.9)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4fc6f4ad-2ca0-4473-b725-177843ba5c75")
 	)
 	(wire
 		(pts
@@ -3032,16 +3032,6 @@
 	)
 	(wire
 		(pts
-			(xy 105.41 91.44) (xy 97.79 91.44)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c9707864-0e4b-48dd-9f55-a508eb875233")
-	)
-	(wire
-		(pts
 			(xy 105.41 43.18) (xy 97.79 43.18)
 		)
 		(stroke
@@ -3092,6 +3082,16 @@
 	)
 	(wire
 		(pts
+			(xy 97.79 90.17) (xy 105.41 90.17)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ecb702aa-8955-4f6e-b16d-8eb28f282a35")
+	)
+	(wire
+		(pts
 			(xy 140.97 59.69) (xy 132.08 59.69)
 		)
 		(stroke
@@ -3109,16 +3109,6 @@
 			(type default)
 		)
 		(uuid "f13f5083-53b6-4fa2-8a09-587fbed93d4f")
-	)
-	(wire
-		(pts
-			(xy 105.41 93.98) (xy 97.79 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "f2f9d65c-1f39-4c8d-a72f-b30613ac4416")
 	)
 	(wire
 		(pts
@@ -3149,16 +3139,6 @@
 			(justify left bottom)
 		)
 		(uuid "04b87b90-ea17-4f9a-a48c-4e6a9040903d")
-	)
-	(label "BAT_SENSE"
-		(at 97.79 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "075db66a-1a78-4fe3-a9ee-63bf1f21f871")
 	)
 	(label "4V2_BAT"
 		(at 97.79 77.47 0)
@@ -3210,16 +3190,6 @@
 		)
 		(uuid "1348c7ec-10d8-464e-9652-b39b130be02d")
 	)
-	(label "CHRG_N"
-		(at 97.79 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "175146f7-c268-489b-a115-41be6a6505f3")
-	)
 	(label "I{slash}O"
 		(at 72.39 54.61 0)
 		(effects
@@ -3241,14 +3211,14 @@
 		(uuid "1972523f-8193-4e7d-bb74-93d24d4783be")
 	)
 	(label "FULL_N"
-		(at 97.79 91.44 0)
+		(at 97.79 90.17 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "25b7d87f-67b8-4588-a9c6-fe872f9dca38")
+		(uuid "1a88e413-bf91-47c5-aebd-b38ab71292e3")
 	)
 	(label "GND"
 		(at 57.15 100.33 0)
@@ -3259,16 +3229,6 @@
 			(justify left bottom)
 		)
 		(uuid "280f7ffc-842c-45d1-8633-493ac5fc56d1")
-	)
-	(label "BTN_SET"
-		(at 97.79 55.88 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "29de6e50-3203-46e8-bad8-be5003779e37")
 	)
 	(label "BTN_RS-2"
 		(at 86.36 67.31 0)
@@ -3450,6 +3410,16 @@
 		)
 		(uuid "5de86ef0-a6cc-4f1e-80fd-1d400357fac3")
 	)
+	(label "BTN_SET"
+		(at 97.79 58.42 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "61c990a2-63bd-419f-b6ea-6dfbe307efe6")
+	)
 	(label "GND"
 		(at 97.79 38.1 0)
 		(effects
@@ -3510,16 +3480,6 @@
 		)
 		(uuid "6f344e08-631e-435f-9dc1-81d4d9bd9682")
 	)
-	(label "BTN_MIN"
-		(at 97.79 58.42 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "710fcf4a-6e4f-438c-8186-1821f0d85631")
-	)
 	(label "SCL"
 		(at 33.02 39.37 0)
 		(effects
@@ -3539,6 +3499,16 @@
 			(justify left bottom)
 		)
 		(uuid "7685623e-cd62-4208-8367-5ccbf7bd8c3b")
+	)
+	(label "CHRG_N"
+		(at 97.79 92.71 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7a852ac7-c21a-435a-8fb7-f030e18ecf88")
 	)
 	(label "BTN_RS-1"
 		(at 97.79 63.5 0)
@@ -3640,6 +3610,16 @@
 		)
 		(uuid "c54eab28-bd36-4291-8247-ee910696d997")
 	)
+	(label "BAT_SENSE"
+		(at 85.09 77.47 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c6381155-2e2c-43ea-99f7-a9a4cee7a6eb")
+	)
 	(label "FULL_N"
 		(at 72.39 52.07 0)
 		(effects
@@ -3689,6 +3669,16 @@
 			(justify left bottom)
 		)
 		(uuid "dfe7f945-9ec5-431c-8e41-23dc5cb6d831")
+	)
+	(label "BTN_MIN"
+		(at 97.79 55.88 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "dfeeafa4-7638-4d87-831c-1d888031c139")
 	)
 	(label "GND"
 		(at 95.25 25.4 0)
@@ -3867,91 +3857,6 @@
 			(project "LCD-2004-CLOCK-PCB"
 				(path "/af747497-447b-43dc-8292-fe937ee12f33"
 					(reference "R2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Connector_Generic:Conn_01x03")
-		(at 110.49 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "199419c1-9a31-416f-a5fa-4a2a297a7df2")
-		(property "Reference" "J4"
-			(at 113.03 90.1699 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "BAT_SENSORS"
-			(at 113.03 92.7099 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x03_P2.54mm_Vertical"
-			(at 110.49 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 110.49 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 110.49 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8486ed45-1403-481f-947e-bee966abf3f1")
-		)
-		(pin "2"
-			(uuid "992cf954-6098-4f23-9783-9bc51283848d")
-		)
-		(pin "3"
-			(uuid "79338c20-dfb1-4602-a6ac-90eb317bc113")
-		)
-		(instances
-			(project "LCD-2004-CLOCK-PCB"
-				(path "/af747497-447b-43dc-8292-fe937ee12f33"
-					(reference "J4")
 					(unit 1)
 				)
 			)
@@ -5205,6 +5110,88 @@
 			(project "LCD-2004-CLOCK-PCB"
 				(path "/af747497-447b-43dc-8292-fe937ee12f33"
 					(reference "C3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector_Generic:Conn_01x02")
+		(at 110.49 90.17 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "adada8b6-1975-4096-a267-aa7f4682ecf0")
+		(property "Reference" "J4"
+			(at 113.03 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "BATTERY SENSORS"
+			(at 113.03 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Connector_PinSocket_2.54mm:PinSocket_1x02_P2.54mm_Vertical"
+			(at 110.49 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 110.49 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 110.49 90.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "10524b25-b5f7-46c0-ada4-723d2950fae9")
+		)
+		(pin "1"
+			(uuid "ed6fc8d9-12a6-44b3-b881-f0e943713ab2")
+		)
+		(instances
+			(project "LCD-2004-CLOCK-PCB"
+				(path "/af747497-447b-43dc-8292-fe937ee12f33"
+					(reference "J4")
 					(unit 1)
 				)
 			)
