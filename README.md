@@ -10,7 +10,7 @@ RT-008 started as a handmade gift. Its circuit board brings together the microco
 
 Designed, soldered and assembled in Ukraine. By **Just V. & KIRA**.
 
-[PCB design files](LCD-2004-CLOCK-PCB/) · [Schematic and routing](#schematic-and-routing) · [Components](BOM.md) · [Assembly and connections](docs/ASSEMBLY.md) · [Firmware v1.1.4](RT008_FIRMWARE_v1_1_4.zip)
+[PCB design files](LCD-2004-CLOCK-PCB/) · [Schematic and routing](#schematic-and-routing) · [Components](BOM.md) · [Assembly and connections](docs/ASSEMBLY.md) · [Firmware v1.1.4](Firmware/RT008_FIRMWARE_v1_1_4.zip)
 
 ## The board
 
@@ -62,7 +62,7 @@ The supplied **v1.1.4 firmware** provides a large-digit clock, a Ukrainian two-w
 
 The centre button switches between clock and calendar. Hold it for seven seconds to enter the corresponding settings; −/+ adjust the value. The latching switch controls the display state. The firmware uses the backpack to control the LCD backlight.
 
-Extract [RT008_FIRMWARE_v1_1_4.zip](RT008_FIRMWARE_v1_1_4.zip) and open the `.ino` inside its matching folder. Build for **ATtiny1614 with megaTinyCore, 10 MHz internal**, and program through UPDI. Keep the four accompanying header files beside the sketch.
+Extract [RT008_FIRMWARE_v1_1_4.zip](Firmware/RT008_FIRMWARE_v1_1_4.zip) and open the `.ino` inside its matching folder. Build for **ATtiny1614 with megaTinyCore, 10 MHz internal**, and program through UPDI. Keep the four accompanying header files beside the sketch.
 
 ## Revisions and building
 
