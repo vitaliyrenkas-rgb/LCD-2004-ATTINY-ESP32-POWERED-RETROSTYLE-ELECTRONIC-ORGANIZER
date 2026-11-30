@@ -19,7 +19,7 @@ A two-layer **98 × 75 mm PCB** brings together the ATtiny1614, DS3231SN real-ti
 
 The supplied firmware provides a large-digit clock, a Ukrainian two-week calendar, battery/charge indication and on-screen −/+ feedback. Build for **ATtiny1614, megaTinyCore, 10 MHz internal**, then program through UPDI.
 
-[Download firmware source archive](https://github.com/vitaliyrenkas-rgb/LCD-2004-ATTINY-ESP32-POWERED-RETROSTYLE-ELECTRONIC-ORGANIZER/raw/refs/heads/v1.0/RT008_FIRMWARE_v1_1_4.zip)
+[Download firmware source archive](https://github.com/vitaliyrenkas-rgb/LCD-2004-ATTINY-ESP32-POWERED-RETROSTYLE-ELECTRONIC-ORGANIZER/raw/refs/heads/v1.0/Firmware/RT008_FIRMWARE_v1_1_4.zip)
 
 **PCB v1.0 and firmware v1.1.4 have independent version numbers.** Hardware v1.1 is maintained in its [separate branch](https://github.com/vitaliyrenkas-rgb/LCD-2004-ATTINY-ESP32-POWERED-RETROSTYLE-ELECTRONIC-ORGANIZER/tree/v.1.1).
 
