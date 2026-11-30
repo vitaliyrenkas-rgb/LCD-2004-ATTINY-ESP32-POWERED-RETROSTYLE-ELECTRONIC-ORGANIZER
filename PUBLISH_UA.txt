@@ -1,0 +1,12 @@
+RENTECH RT-008 — публікація релізу
+
+1. У гілку v1.0 завантажити README.md, BOM.md і RT008_FIRMWARE_v1_1_4.zip у корінь; ASSEMBLY.md — у папку docs/.
+2. README використовує фото та зображення, які вже є в LCD-2004-CLOCK-PCB/IMG/. Нові папки із зображеннями не потрібні.
+3. Releases → Draft a new release.
+4. Tag: pcb-v1.0. Target: v1.0.
+5. Title: RENTECH RT-008 — PCB v1.0 / Firmware v1.1.4
+6. У текст релізу скопіювати вміст RELEASE_NOTES.md.
+7. За бажанням додати до Assets архів прошивки та наявний у репозиторії архів RT-008_V1.0. Fabrication Outputs.zip.
+8. Переглянути Preview і натиснути Publish release.
+
+Репозиторій під час перевірки був приватним. Для публічного доступу потрібна видимість Public у Settings → General → Danger Zone → Change repository visibility.
