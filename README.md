@@ -49,8 +49,8 @@ The editable [KiCad schematic](LCD-2004-CLOCK-PCB/LCD-2004-CLOCK-PCB.kicad_sch) 
 
 | | |
 | :---: | :---: |
-| ![Assembled RT-008, view 1](LCD-2004-CLOCK-PCB/IMG/Device%20Photos/20261130_214240.jpg) | ![Assembled RT-008, view 2](LCD-2004-CLOCK-PCB/IMG/Device%20Photos/20261130_214308.jpg) |
-| ![Assembled RT-008, view 3](LCD-2004-CLOCK-PCB/IMG/Device%20Photos/20261130_214327.jpg) | ![Assembled RT-008, view 4](LCD-2004-CLOCK-PCB/IMG/Device%20Photos/20261130_214351.jpg) |
+| ![Assembled RT-008, view 1](docs/images/assembled-splash.jpg) | ![Assembled RT-008, view 2](docs/images/assembled-side.jpg) |
+| ![Assembled RT-008, view 3](docs/images/assembled-pcb.jpg) | ![Assembled RT-008, view 4](docs/images/assembled-calendar.jpg) |
 
 [View the complete build photo gallery](LCD-2004-CLOCK-PCB/IMG/Device%20Photos/).
 
